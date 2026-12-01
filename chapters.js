@@ -147,6 +147,14 @@ window.CHAPTERS = [
   href: 'chapters/chapter-71.html',
   status: 'Read chapter'
 },
+{
+  number: 72,
+  title: 'Chapter 72',
+  description: 'Varkas and Talia depart for the East. Despite his attentive gestures, Talia struggles to understand his intentions and suppress her lingering feelings.',
+  tags: ['Talia', 'Varkas', 'Tyrone', 'Eastern Territory'],
+  href: 'chapters/chapter-72.html',
+  status: 'Read chapter'
+},
   {
   number: 321,
   title: 'Chapter 321',
