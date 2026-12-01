@@ -139,6 +139,14 @@ window.CHAPTERS = [
   href: 'chapters/chapter-70.html',
   status: 'Read chapter'
 },
+{
+  number: 71,
+  title: 'Chapter 71',
+  description: 'Talia struggles with her feelings after their wedding night, while Varkas prepares for their departure to the East.',
+  tags: ['Talia', 'Varkas', 'Marriage', 'Departure'],
+  href: 'chapters/chapter-71.html',
+  status: 'Read chapter'
+},
   {
   number: 321,
   title: 'Chapter 321',
