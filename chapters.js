@@ -155,6 +155,8 @@ window.CHAPTERS = [
   href: 'chapters/chapter-72.html',
   status: 'Read chapter'
 },
+  
+{ number: 73, title: 'Chapter 73', description: 'Memories of a stolen childhood, a direwolf attack, and the unsettling news of Talia’s disappearance.', tags: ['Varkas','Talia','Childhood','Direwolves','Eastern Territory'], href: 'chapters/chapter-73.html', status: 'Read chapter' },
   {
   number: 321,
   title: 'Chapter 321',
