@@ -59,43 +59,7 @@ chaptersScript.onload = () => {
       max: Infinity
     }
   ];
-    {
-      label: 'Act IV',
-      title: 'The Wolf Recites Poems Every Night',
-      subtitle: 'Chapters 247–Present',
-      min: 247,
-      max: Infinity
-    },
-    {
-      label: 'Act III',
-      title: 'That Grave Bears No Name',
-      subtitle: 'Chapters 164–246',
-      min: 164,
-      max: 246
-    },
-    {
-      label: 'Act II',
-      title: 'Despair Is Tinged with Ash',
-      subtitle: 'Chapters 73–163',
-      min: 73,
-      max: 163
-    },
-    {
-      label: 'Act I',
-      title: 'This Love Is Like a Curse',
-      subtitle: 'Chapters 2–72',
-      min: 2,
-      max: 72
-    },
-    {
-      label: 'Chapter 1',
-      title: 'Chapter 1',
-      subtitle: 'Before Act I',
-      min: 1,
-      max: 1
-    }
-  ];
-
+  
   let selected = 3;
 
   const tabs = document.createElement('div');
