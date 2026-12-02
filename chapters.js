@@ -262,4 +262,5 @@ window.CHAPTERS = [
   status: 'Read chapter'
 },
 { number: 334, title: 'Chapter 334', description: 'Khan witnesses Talia’s deteriorating condition and vows to prevent the tragedy that awaits her.', tags: ['Varkas','Khan','Talia','Edric','Armund Forest','Second Timeline'], href: 'chapters/chapter-334.html', status: 'Read chapter' },
+{ number: 335, title: 'Chapter 335', description: 'Beneath the moonlit sky, the wolf recites a poem for the woman he longs to comfort.', tags: ['Varkas','Khan','Talia','Edric','Kalmor','Armund Forest'], href: 'chapters/chapter-335.html', status: 'Read chapter' },
 ];
