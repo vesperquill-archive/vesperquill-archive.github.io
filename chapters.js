@@ -161,7 +161,9 @@ window.CHAPTERS = [
 { number: 75, title: 'Chapter 75', description: 'Talia arrives at Raedgo Castle, where Varkas insists on caring for her despite her protests, and she encounters Lucas for the first time.', tags: ['Varkas','Talia','Lucas','Tyrone','Sierkhan','Raedgo Castle'], href: 'chapters/chapter-75.html', status: 'Read chapter' },
   
 { number: 76, title: 'Chapter 76', description: 'Talia settles into her new chambers at Raedgo Castle, while Raina and Lucas discuss their unexpected sister-in-law.', tags: ['Varkas','Talia','Lucas','Raina','Sierkhan','Kalmor','Raedgo Castle'], href: 'chapters/chapter-76.html', status: 'Read chapter' },
-  {
+  
+{ number: 77, title: 'Chapter 77', description: 'Lucas grows increasingly curious about Talia, while Varkas comes to her bedside and leaves her unsettled by his unfamiliar Eastern attire.', tags: ['Varkas','Talia','Lucas','Raina','Tyrone','Sierkhan','Raedgo Castle'], href: 'chapters/chapter-77.html', status: 'Read chapter' },
+{
   number: 321,
   title: 'Chapter 321',
   description: 'Khan secretly prepares everything Talia needs to escape Raedgo Castle and leads her toward freedom.',
