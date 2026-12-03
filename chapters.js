@@ -155,8 +155,8 @@ window.CHAPTERS = [
   href: 'chapters/chapter-72.html',
   status: 'Read chapter'
 },
-  
 { number: 73, title: 'Chapter 73', description: 'Memories of a stolen childhood, a direwolf attack, and the unsettling news of Talia’s disappearance.', tags: ['Varkas','Talia','Childhood','Direwolves','Eastern Territory'], href: 'chapters/chapter-73.html', status: 'Read chapter' },
+{ number: 74, title: 'Chapter 74', description: 'Varkas comforts a frightened Talia, while their journey brings them to the imposing walls of Raedgo Castle.', tags: ['Varkas','Talia','Tyrone','Kalmor','Raedgo Castle'], href: 'chapters/chapter-74.html', status: 'Read chapter' },
   {
   number: 321,
   title: 'Chapter 321',
