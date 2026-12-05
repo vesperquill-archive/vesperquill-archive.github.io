@@ -163,6 +163,8 @@ window.CHAPTERS = [
 { number: 76, title: 'Chapter 76', description: 'Talia settles into her new chambers at Raedgo Castle, while Raina and Lucas discuss their unexpected sister-in-law.', tags: ['Varkas','Talia','Lucas','Raina','Sierkhan','Kalmor','Raedgo Castle'], href: 'chapters/chapter-76.html', status: 'Read chapter' },
   
 { number: 77, title: 'Chapter 77', description: 'Lucas grows increasingly curious about Talia, while Varkas comes to her bedside and leaves her unsettled by his unfamiliar Eastern attire.', tags: ['Varkas','Talia','Lucas','Raina','Tyrone','Sierkhan','Raedgo Castle'], href: 'chapters/chapter-77.html', status: 'Read chapter' },
+  
+{ number: 78, title: 'Chapter 78', description: 'Talia clashes with Varkas over her medical treatment, while her husband remains determined to oversee her recovery.', tags: ['Varkas','Talia','Aretha','Brisa','Sierkhan','House Taren','Raedgo Castle'], href: 'chapters/chapter-78.html', status: 'Read chapter' },
 {
   number: 321,
   title: 'Chapter 321',
