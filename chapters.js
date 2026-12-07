@@ -167,6 +167,8 @@ window.CHAPTERS = [
 { number: 78, title: 'Chapter 78', description: 'Talia clashes with Varkas over her medical treatment, while her husband remains determined to oversee her recovery.', tags: ['Varkas','Talia','Aretha','Brisa','Sierkhan','House Taren','Raedgo Castle'], href: 'chapters/chapter-78.html', status: 'Read chapter' },
   
 { number: 79, title: 'Chapter 79', description: 'Talia struggles to adjust to her new household and meets Tiuran, while Varkas revisits the homeland preserved in his colourless memories.', tags: ['Talia','Varkas','Tiuran','Aretha','Brisa','Nanny','Sierkhan','Kalmor'], href: 'chapters/chapter-79.html', status: 'Read chapter' },
+  
+{ number: 80, title: 'Chapter 80', description: 'Varkas discovers growing unrest in Kalmor and refuses to compromise Talia’s recovery for the sake of his household’s expectations.', tags: ['Varkas','Talia','Daren','Sierkhan','Kalmor','Heretics','Armund Forest','Raedgo Castle'], href: 'chapters/chapter-80.html', status: 'Read chapter' },
 
 {
   number: 321,
