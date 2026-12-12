@@ -171,6 +171,8 @@ window.CHAPTERS = [
 { number: 80, title: 'Chapter 80', description: 'Varkas discovers growing unrest in Kalmor and refuses to compromise Talia’s recovery for the sake of his household’s expectations.', tags: ['Varkas','Talia','Daren','Sierkhan','Kalmor','Heretics','Armund Forest','Raedgo Castle'], href: 'chapters/chapter-80.html', status: 'Read chapter' },
   
 { number: 81, title: 'Chapter 81', description: 'Varkas’s desire to keep Talia away from the eyes of his vassals leads to another painful misunderstanding, while tensions rise at the welcoming banquet.', tags: ['Varkas','Talia','Senevier','Sierkhan','House Gutban','Kalmor','Raedgo Castle'], href: 'chapters/chapter-81.html', status: 'Read chapter' },
+  
+{ number: 82, title: 'Chapter 82', description: 'Political tensions escalate at the welcoming banquet when Lord Gutban questions Varkas’s marriage, prompting Talia to make an unforgettable entrance.', tags: ['Varkas','Talia','Alec Gutban','Daren','Sierkhan','Kalmor','Raedgo Castle'], href: 'chapters/chapter-82.html', status: 'Read chapter' },
 
 {
   number: 321,
