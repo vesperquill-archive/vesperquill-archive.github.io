@@ -175,6 +175,8 @@ window.CHAPTERS = [
 { number: 82, title: 'Chapter 82', description: 'Political tensions escalate at the welcoming banquet when Lord Gutban questions Varkas’s marriage, prompting Talia to make an unforgettable entrance.', tags: ['Varkas','Talia','Alec Gutban','Daren','Sierkhan','Kalmor','Raedgo Castle'], href: 'chapters/chapter-82.html', status: 'Read chapter' },
   
 { number: 83, title: 'Chapter 83', description: 'Talia confronts Lord Gutban, while Varkas makes a decision that leaves the entire banquet hall in uproar.', tags: ['Varkas','Talia','Alec Gutban','Daren','Sierkhan','Kalmor','Raedgo Castle'], href: 'chapters/chapter-83.html', status: 'Read chapter' },
+  
+{ number: 84, title: 'Chapter 84', description: 'Lucas witnesses an unexpected side of his brother as the confrontation between Varkas and Lord Gutban culminates in a duel.', tags: ['Varkas','Talia','Lucas','Raina','Tyrone','Daren','Alec Gutban','Raedgo Castle'], href: 'chapters/chapter-84.html', status: 'Read chapter' },
 
 {
   number: 321,
