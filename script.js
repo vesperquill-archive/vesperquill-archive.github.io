@@ -82,7 +82,19 @@ chaptersScript.onload = () => {
     tabs.append(button);
     return button;
   });
+const sideStory = document.createElement('button');
+sideStory.type = 'button';
+sideStory.className = 'chapter-tab';
+sideStory.textContent = 'Special Side Stories';
+sideStory.style.background = '#142442';
+sideStory.style.color = '#ffffff';
+sideStory.style.borderColor = '#142442';
 
+sideStory.addEventListener('click', () => {
+  window.location.href = 'what-if.html';
+});
+
+tabs.append(sideStory);
   const controls = search.closest('.controls');
 
   if (controls) {
