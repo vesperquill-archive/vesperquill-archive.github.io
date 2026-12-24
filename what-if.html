@@ -5,7 +5,49 @@
 </style></head>
 <body class="closed"><header><a class="brand" href="https://vesperquill-archive.github.io/">The Vesperquill Archive</a><a class="back" href="https://vesperquill-archive.github.io/">← Back to archive</a></header>
 <main><div class="eyebrow">Special Side Stories</div><h1>The Forgotten Field</h1><p class="sub">03. What If Story</p>
-<div class="stage" id="stage"><button class="cover" id="cover" aria-label="Open the book"></button><div class="book" id="book" aria-label="Book pages"><article class="page left" id="left"></article><article class="page right" id="right"></article></div></div>
+<div class="stage" id="stage">
+
+<style>
+.closed #stage {
+  gap: clamp(15px, 4vw, 40px);
+}
+
+.closed #stage > .cover,
+.closed #stage > .side-story-link {
+  width: min(43vw, 350px);
+  max-width: 46%;
+  flex-shrink: 1;
+}
+
+.side-story-link {
+  display: block;
+  aspect-ratio: 268 / 378;
+  border-radius: 2px 7px 7px 2px;
+  box-shadow: 7px 11px 0 #c4bdaf,
+              11px 15px 0 #877b68,
+              19px 28px 43px #372b2350;
+  transition: transform .3s ease;
+  overflow: hidden;
+}
+
+.side-story-link:hover {
+  transform: translateY(-5px);
+}
+
+.side-story-link img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+</style>
+
+<a class="side-story-link cover-only"
+   href="side-story-02.html"
+   aria-label="Read Side Story 02">
+  <img src="side-story-02-cover.png"
+       alt="02. The Reason Behind Her Aversion to Horses">
+</a><button class="cover" id="cover" aria-label="Open the book"></button><div class="book" id="book" aria-label="Book pages"><article class="page left" id="left"></article><article class="page right" id="right"></article></div></div>
 <div class="controls"><button id="open" class="primary cover-only">Open the book</button><button id="home" class="reader-only">Cover</button><button id="prev" class="reader-only" aria-label="Previous page">← Previous</button><span id="status" class="status reader-only" role="status"></span><button id="next" class="primary reader-only">Next →</button></div>
 <p class="hint reader-only">Use the arrow keys or swipe to turn the pages.</p><p class="note">Unofficial fan translation · Private review copy</p>
 <footer class="credit">Original story by Kim Suji. All rights belong to the author and original publisher. Cover artwork belongs to its respective rights holders. Please support the official release.</footer></main>
