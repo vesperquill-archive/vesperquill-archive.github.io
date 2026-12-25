@@ -299,4 +299,12 @@ window.CHAPTERS = [
 { number: 348, title: 'Chapter 348', description: 'As mysterious beasts repel the enemy, Talia takes command and risks her own safety to protect the villagers.', tags: ['Talia','Khan','Zram','Kalmor','Sierkhan','Second Timeline'], href: 'chapters/chapter-348.html', status: 'Read chapter' },
 { number: 349, title: 'Chapter 349', description: 'As the enemy breaches Kalmor’s defenses, Talia risks her life to protect the castle while a mysterious flock of birds comes to her rescue.', tags: ['Talia','Kalmor','Raedgo Castle','Second Timeline'], href: 'chapters/chapter-349.html', status: 'Read chapter' },
 { number: 350, title: 'Chapter 350', description: 'As the people of Kalmor hail Talia as their saviour, she takes charge of the city and prepares for a prolonged siege.', tags: ['Talia','Raina','Modrian','Kalmor','Sierkhan','Second Timeline'], href: 'chapters/chapter-350.html', status: 'Read chapter' },
+{
+  number: 351,
+  title: 'Chapter 351',
+  description: 'As Talia cares for the refugees and prepares for the siege, an unexpected revelation gives her hope that Khan may have come to her rescue.',
+  tags: ['Talia', 'Khan', 'Kalmor', 'Sierkhan', 'Second Timeline'],
+  href: 'chapters/chapter-351.html',
+  status: 'Read chapter'
+},
 ];
