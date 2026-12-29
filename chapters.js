@@ -307,4 +307,12 @@ window.CHAPTERS = [
   href: 'chapters/chapter-351.html',
   status: 'Read chapter'
 },
+{
+  number: 352,
+  title: 'Chapter 352',
+  description: 'As Khan struggles to hold back the enemy, Talia leads relief efforts and gives the people of Kalmor hope.',
+  tags: ['Talia', 'Khan', 'Varkas', 'Kalmor', 'Armund Forest', 'Second Timeline'],
+  href: 'chapters/chapter-352.html',
+  status: 'Read chapter'
+},
 ];
