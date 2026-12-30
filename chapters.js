@@ -315,4 +315,12 @@ window.CHAPTERS = [
   href: 'chapters/chapter-352.html',
   status: 'Read chapter'
 },
+{
+  number: 353,
+  title: 'Chapter 353',
+  description: 'As the attacks on Kalmor intensify, Talia rescues Raina and faces a difficult decision about the refugees.',
+  tags: ['Talia', 'Raina', 'Brisa', 'Kalmor', 'Raedgo Castle', 'Second Timeline'],
+  href: 'chapters/chapter-353.html',
+  status: 'Read chapter'
+},
 ];
