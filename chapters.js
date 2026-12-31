@@ -323,4 +323,12 @@ window.CHAPTERS = [
   href: 'chapters/chapter-353.html',
   status: 'Read chapter'
 },
+{
+  number: 354,
+  title: 'Chapter 354',
+  description: 'As Talia manages the growing refugee crisis, she questions the source of the enemy’s weapons and has an unexpected conversation with Raina.',
+  tags: ['Talia', 'Raina', 'Senevier', 'Varkas', 'Kalmor', 'Zram', 'Second Timeline'],
+  href: 'chapters/chapter-354.html',
+  status: 'Read chapter'
+},
 ];
