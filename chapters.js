@@ -331,4 +331,12 @@ window.CHAPTERS = [
   href: 'chapters/chapter-354.html',
   status: 'Read chapter'
 },
+{
+  number: 355,
+  title: 'Chapter 355',
+  description: 'As Kalmor faces a devastating siege, Talia shelters the refugees and finally understands why she is so desperate to protect Varkas’s home.',
+  tags: ['Talia', 'Raina', 'Varkas', 'Khan', 'Kalmor', 'Raedgo Castle', 'Second Timeline'],
+  href: 'chapters/chapter-355.html',
+  status: 'Read chapter'
+},
 ];
